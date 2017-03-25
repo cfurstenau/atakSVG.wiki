@@ -1,0 +1,3 @@
+Welcome to the atakSVG wiki!
+
+The purpose of this project is to develop a SVG based product that will hopefully help IT organizations of complex infrastructure and network with their monitoring and troubleshooting efforts.  By understanding how everything is connected, one can easily identify the potential problem and isolate it before it becomes a random troubleshooting in the dark methodology.  Having data flow knowledge of the system will help operators learn and assist in the triage of a troubleshooting effort from a first tier.
